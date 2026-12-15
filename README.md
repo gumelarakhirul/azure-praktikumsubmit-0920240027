@@ -1,3 +1,25 @@
+# PraktikumSubmit
+
+An Express application that renders EJS views and includes an Azure deployment workflow.
+
+## Start here
+
+[Open `app.js`](app.js)
+
+## Local setup
+
+Check [package.json](package.json) for runtime requirements and available scripts. With Node.js and npm installed, run the following from the repository root.
+
+```sh
+npm ci
+npm run
+```
+
+Choose the development script listed for your environment.
+
+<details>
+<summary>Original project documentation</summary>
+
 # PraktikumSubmit - Azure Cloud Service Project
 
 PraktikumSubmit adalah aplikasi web sederhana berbasis **Node.js + Express** yang digunakan untuk pengumpulan tugas praktikum mahasiswa.  
@@ -66,3 +88,5 @@ PraktikumSubmit/
 │   │── admin-login.ejs
 │── public/
 │── uploads/
+
+</details>
